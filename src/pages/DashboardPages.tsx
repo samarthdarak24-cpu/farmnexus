@@ -22,6 +22,9 @@ import { BlockchainVerifyPage } from './BlockchainVerifyPage';
 import { PaymentsPage } from '../components/dashboard/PaymentsPage';
 import { ProducePage } from '../components/dashboard/ProducePage';
 import { LiveMandiPage } from '../components/dashboard/LiveMandiPage';
+import FpoFarmersPageNew from '../components/dashboard/FpoFarmersPage';
+import FpoProducePageNew from '../components/dashboard/FpoProducePage';
+import FpoStockHubPageNew from '../components/dashboard/FpoStockHubPage';
 
 const crops = ['Tomato', 'Onion', 'Wheat', 'Pomegranate', 'Potato', 'Soybean', 'Cotton'];
 const states = ['Maharashtra', 'Karnataka', 'Madhya Pradesh', 'Gujarat', 'Rajasthan', 'Punjab'];
@@ -4317,9 +4320,9 @@ export const FarmerPages = {
 
 export const FpoPages = {
   Dashboard: FpoDashboardPage,
-  Farmers: FpoFarmersPage,
-  Produce: FpoProducePage,
-  Aggregation: FpoAggregationPage,
+  Farmers: () => <DashboardLayout role="fpo"><FpoFarmersPageNew /></DashboardLayout>,
+  Produce: () => <DashboardLayout role="fpo"><FpoProducePageNew /></DashboardLayout>,
+  Aggregation: () => <DashboardLayout role="fpo"><FpoStockHubPageNew /></DashboardLayout>,
   Inventory: FpoInventoryPage,
   Orders: FpoOrdersPage,
   Buyers: FpoBuyersPage,
