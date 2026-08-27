@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import {
   MapPin, CloudSun, ChevronRight, Calendar, ArrowUpRight, Upload,
   TrendingUp, CircleHelp, Plus, Brain, Droplets, IndianRupee, AlertCircle,
-  Activity, ShieldCheck, ShoppingCart, BarChart3,
+  Activity, ShieldCheck, ShoppingCart, BarChart3, CheckCircle,
 } from 'lucide-react';
 import {
   AreaChart, Area, XAxis, YAxis, Tooltip, ResponsiveContainer,

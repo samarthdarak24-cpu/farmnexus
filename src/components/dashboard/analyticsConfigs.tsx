@@ -314,11 +314,7 @@ export const FarmerAnalyticsDashboard: React.FC = () => (
   </DashboardLayout>
 );
 
-export const FpoAnalyticsDashboard: React.FC = () => (
-  <DashboardLayout role="fpo">
-    <AnalyticsDashboard config={FPO_ANALYTICS_CONFIG} />
-  </DashboardLayout>
-);
+export { default as FpoAnalyticsDashboard } from './FpoDashboardPage';
 
 export const BuyerAnalyticsDashboard: React.FC = () => (
   <DashboardLayout role="buyer">
